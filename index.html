@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>사회정서학습 - 오늘 하루는 어땠나요?</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <div class="welcome-container">
+        <div class="welcome-content">
+          <h1 class="main-title">🌟 오늘 하루는 어땠나요? 🌟</h1>
+          <p class="subtitle">
+            학교에서 보낸 하루를 친구처럼 대화하고<br/>
+            마음 속 이야기를 그림으로 표현해보세요
+          </p>
+          
+          <!-- 로그인 전 화면 -->
+          <div id="login-section" class="login-section">
+            <button id="google-login-button" class="google-login-button">
+              <span class="google-icon">🔐</span>
+              <span class="google-text">Google로 로그인하기</span>
+            </button>
+          </div>
+          
+          <!-- 로그인 후 화면 -->
+          <div id="authenticated-section" class="authenticated-section" style="display: none;">
+            <div class="user-info">
+              <div id="user-avatar" class="user-avatar"></div>
+              <div id="user-name" class="user-name"></div>
+              <button id="logout-button" class="logout-button">로그아웃</button>
+            </div>
+            
+            <div class="button-group">
+              <a href="student.html" class="nav-button student-button">
+                <span class="button-icon">👨‍🎓</span>
+                <span class="button-text">학생 활동하기</span>
+              </a>
+              
+              <a href="teacherMonitor.html" id="teacher-monitor-button" class="nav-button teacher-button" style="display: none;">
+                <span class="button-icon">👩‍🏫</span>
+                <span class="button-text">교사 모니터링</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/index.js"></script>
+  </body>
+</html>

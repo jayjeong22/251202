@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>학생 활동 - 오늘 하루는 어땠나요?</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <div class="student-container">
+        <!-- 사용자 정보 표시 -->
+        <div class="user-info-bar">
+          <div class="user-info-content">
+            <div id="user-avatar-student" class="user-avatar-small"></div>
+            <div class="user-details">
+              <div id="user-name-student" class="user-name-student"></div>
+              <div id="user-email-student" class="user-email-student"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 챗봇 대화 화면 -->
+        <div id="chatbot-screen" class="screen active">
+          <div class="chat-header">
+            <h2>💬 오늘 하루 이야기하기</h2>
+            <p class="chat-subtitle">친구처럼 편하게 대화해보세요</p>
+          </div>
+          
+          <div id="chat-messages" class="chat-messages">
+            <div class="message bot-message">
+              <div class="message-avatar">🤖</div>
+              <div class="message-content">
+                안녕! 오늘 학교에서 하루는 어땠어? 어떤 일이 있었는지 이야기해줄 수 있을까?
+              </div>
+            </div>
+          </div>
+          
+          <div class="chat-input-container">
+            <input 
+              type="text" 
+              id="user-input" 
+              class="chat-input" 
+              placeholder="여기에 메시지를 입력하세요..."
+              maxlength="200"
+            />
+            <button id="send-button" class="send-button">전송</button>
+          </div>
+          
+          <div class="chat-footer">
+            <div class="turn-counter">
+              대화 횟수: <span id="turn-count">0</span> / 7
+            </div>
+            <button id="end-chat-button" class="end-chat-button" disabled>
+              대화 끝내기
+            </button>
+          </div>
+        </div>
+
+        <!-- 그림 그리기 화면 -->
+        <div id="drawing-screen" class="screen">
+          <div class="drawing-header">
+            <h2>🎨 오늘 하루를 그림으로 표현해보세요</h2>
+            <p class="drawing-subtitle">마음 속 이야기를 자유롭게 그려보세요</p>
+          </div>
+          
+          <div class="drawing-container">
+            <canvas id="drawing-canvas" width="800" height="600"></canvas>
+          </div>
+          
+          <div class="drawing-controls">
+            <button id="clear-button" class="control-button">지우기</button>
+            <button id="submit-drawing-button" class="submit-button">제출하기</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

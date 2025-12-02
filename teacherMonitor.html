@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>교사 모니터링 - 오늘 하루는 어땠나요?</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <div class="teacher-container">
+        <!-- 헤더 -->
+        <div class="admin-header">
+          <h1>👩‍🏫 교사 모니터링</h1>
+          <p>학생들의 활동을 확인하세요</p>
+          <div class="admin-user-info">
+            <span id="admin-name">관리자</span>
+            <button id="admin-logout-button" class="logout-button">로그아웃</button>
+          </div>
+        </div>
+
+        <!-- 메인 컨텐츠 영역 -->
+        <div class="admin-main-content">
+          <!-- 좌측: 날짜 필터 및 사용자 목록 -->
+          <div class="admin-left-panel">
+            <div class="date-filter-section">
+              <h3>📅 날짜 선택</h3>
+              <div id="date-checkboxes" class="date-checkboxes">
+                <p class="loading-text">데이터를 불러오는 중...</p>
+              </div>
+            </div>
+            
+            <div class="user-list-section">
+              <h3>👥 학생 목록</h3>
+              <div id="user-list" class="user-list">
+                <p class="empty-text">날짜를 선택해주세요</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 가운데: 대화 내용 -->
+          <div class="admin-center-panel">
+            <div class="panel-header">
+              <h3>💬 대화 내용</h3>
+            </div>
+            <div id="conversation-content" class="conversation-content">
+              <p class="empty-text">학생을 선택해주세요</p>
+            </div>
+          </div>
+
+          <!-- 오른쪽: 그림 -->
+          <div class="admin-right-panel">
+            <div class="panel-header">
+              <h3>🎨 그림</h3>
+            </div>
+            <div id="drawing-content" class="drawing-content">
+              <p class="empty-text">학생을 선택해주세요</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/admin.js"></script>
+  </body>
+</html>

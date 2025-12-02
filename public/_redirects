@@ -1,0 +1,4 @@
+# Netlify SPA 라우팅 설정
+# 모든 요청을 index.html로 리다이렉트 (404 방지)
+/*    /index.html   200
+

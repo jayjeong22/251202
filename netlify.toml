@@ -1,0 +1,18 @@
+# Netlify 배포 설정 파일
+
+[build]
+  # 빌드 명령어
+  command = "npm run build"
+  # 빌드 결과물 디렉토리
+  publish = "dist"
+
+# 환경변수 설정 (Netlify 대시보드에서도 설정 가능)
+# [build.environment]
+#   NODE_VERSION = "18"
+
+# SPA 라우팅 설정 (모든 경로를 index.html로 리다이렉트)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
